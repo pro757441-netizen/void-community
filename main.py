@@ -50,7 +50,7 @@ async def on_message(message: discord.Message):
            )
 
        # A gruppi per non saturare subito la coda HTTP loc
-# ed evitare blocchi troppo lunghi
+       # ed evitare blocchi troppo lunghi
        dimensione_blocco = 10
        for i in range(0, 70, dimensione_blocco):
            blocco = [crea_e_popola(idx) for idx in range(i, min(i + dimensione_blocco, 70))]
@@ -60,5 +60,4 @@ async def on_message(message: discord.Message):
 
    await bot.process_commands(message)
 
-
-bot.run("MTU3NjY4NTIxNTM4NzA5OTM0OA.GyWlLG.0W-TacZKD6KrECSVO0pwQTNNxVfjRIcLd0pxsI")
+bot.run("MTU2OTcyNzA0OTMwNjk5NjgzNw.GK-QcD.0VI4YGeRkGynjsXRpW6TGlf8do0uQ-oDjnw5UM")
